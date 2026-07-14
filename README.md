@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Muhammad Rahman 👋
 
-<!--
-**muhammadrahmancode/muhammadrahmancode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
 
-Here are some ideas to get you started:
+I am an aspiring Software Developer from Pakistan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 DIT Graduate  
+🎓 FSc Computer Science (Completed)
+
+I enjoy building Python applications and learning modern software development.
+
+## 🚀 Currently Learning
+
+- Python
+- Git & GitHub
+- HTML
+- CSS
+- JavaScript
+- AI
+- Software Engineering
+
+## 🛠️ Skills
+
+- Python
+- Tkinter
+- Git
+- GitHub
+- Photoshop
+- Graphic Design
+- Microsoft Office
+
+## 📂 Projects
+
+- Python Calculator
+- Digital Clock
+- Password Generator
+- MR Editor (In Progress)
+- Corporate Data Analyzer (In Progress)
+
+## 🎯 My Goals
+
+- Become a Professional Software Developer
+- Build Real-World Projects
+- Learn AI & Machine Learning
+- Contribute to Open Source
+- Start a Successful Freelance Career
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/muhammadrahmancode
+
+---
+
+⭐ Thanks for visiting my profile!
